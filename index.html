@@ -3,18 +3,22 @@
 <head>
     <style>
         body {
-            /* 浅蓝背景 */
-            background-color: #e6f4ff;
+            /* 渐变背景 */
+            background: linear-gradient(135deg, #e6f4ff, #d0e8ff);
             text-align: center;
             padding-top: 80px;
+            margin: 0;
         }
         h1 {
             color: #2266cc;
             font-size: 48px;
+            /* 淡入动画 */
+            animation: fadeIn 1.2s ease-in;
         }
         p {
             font-size: 20px;
             color: #333;
+            animation: fadeIn 1..5s ease-in;
         }
         a {
             color: #0077dd;
@@ -22,21 +26,34 @@
         }
         button {
             margin-top: 30px;
-            padding: 12px  24px;
+            padding: 12px 24px;
             font-size: 18px;
             border: none;
             background: #2266cc;
             color: white;
-            border-radius:  8px;
+            border-radius: 8px;
+            cursor: pointer;
+            animation: fadeIn 1.8s ease-in;
+        }
+        img {
+            width: 320px;
+            border-radius: 12px;
+            margin-top: 20px;
+            animation: fadeIn 2s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
         }
     </style>
 </head>
 <body>
     <h1>Hello GitHub Pages！</h1>
     <p>我的第一个静态网站！</p>
-    <!-- 跳转链接，点它会打开百度 -->
+    <!-- 网上公开图片链接，直接可用 -->
+    <img src="https://://picsum.photos/600/400" alt="示例图片">
     <p><a href="https://www.baidu.com">点我跳转百度</a></p>
-    <!-- 按钮，点击弹出提示 -->
     <button onclick="alert('太棒啦！你学会网页啦！')">点我试试</button>
 </body>
 </html>
+<img src="https://picsum.photos/600/400" alt="示例图片">
