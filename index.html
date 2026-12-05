@@ -3,7 +3,6 @@
 <head>
     <style>
         body {
-            /* 渐变背景 */
             background: linear-gradient(135deg, #e6f4ff, #d0e8ff);
             text-align: center;
             padding-top: 80px;
@@ -12,13 +11,12 @@
         h1 {
             color: #2266cc;
             font-size: 48px;
-            /* 淡入动画 */
             animation: fadeIn 1.2s ease-in;
         }
         p {
             font-size: 20px;
             color: #333;
-            animation: fadeIn 1..5s ease-in;
+            animation: fadeIn 1.5s ease-in;
         }
         a {
             color: #0077dd;
@@ -38,7 +36,8 @@
         img {
             width: 320px;
             border-radius: 12px;
-            margin-top: 20px;
+            margin: 20px auto; /* auto 左右自动，实现居中 */
+            display: block;     /* 关键！块元素才能靠 margin auto 居中 */
             animation: fadeIn 2s ease-in;
         }
         @keyframes fadeIn {
@@ -50,10 +49,8 @@
 <body>
     <h1>Hello GitHub Pages！</h1>
     <p>我的第一个静态网站！</p>
-    <!-- 网上公开图片链接，直接可用 -->
-    <img src="https://://picsum.photos/600/400" alt="示例图片">
+    <img src="https://picsum.photos/600/400" alt="示例图片">
     <p><a href="https://www.baidu.com">点我跳转百度</a></p>
     <button onclick="alert('太棒啦！你学会网页啦！')">点我试试</button>
 </body>
 </html>
-<img src="https://picsum.photos/600/400" alt="示例图片">
